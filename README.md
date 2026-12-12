@@ -1,5 +1,5 @@
 # TurtlePCB
-My PCB project that will be a turtle for half life
+My PCB project that will be a turtle for scraps.
 This PCB board is inspired by a turtle and the LED's are its flippers and eyes
 It has lighting components and a timer so that the LED's can blink
 
