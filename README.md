@@ -18,4 +18,4 @@ Here is my bill of materials:
 | Turtle PCB | $23.11 | 1 | JLCPCB | <img width="1881" height="557" alt="Screenshot 2026-11-08 212936" src="https://github.com/user-attachments/assets/560a1158-0fc9-437e-888b-4ee95037ab06" /> |
 | Turtle PCB Parts | $21.79 | 1 | LCSC | <img width="462" height="393" alt="Screenshot 2026-12-11 204653" src="https://github.com/user-attachments/assets/c111bf55-baa1-48d0-9ee1-b76a2ff2c44b" />
  |
-| **Total** | 46.90 | | | |
+| **Total** | 44.90 | | | |
